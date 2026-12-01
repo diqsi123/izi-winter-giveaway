@@ -154,3 +154,6 @@ input::placeholder { color: var(--muted); }
   .cookie .wrap { display: grid; gap: 8px; }
   .cookie p { display: none; }
 }
+
+/* Pages preview: reduce only the ambient snow layer to 80% of its local opacity. */
+.snowfall { opacity: .8; }
